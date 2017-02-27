@@ -1,13 +1,13 @@
-== Servers config ==
+# == Servers config ==
 
-=== Initial setup ===
+## === Initial setup ===
 Remove erro on
   vi /etc/apt/sources.list
 
 Update and install sudo
   apt-get update && apt-get -y upgrade
 
-=== Install Apache PHP  ===
+## === Install Apache PHP  ===
   apt-get install -y apache2 libapache2-mod-php5 php5 php5-curl
 
 === SSL Cert Installation ===
