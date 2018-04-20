@@ -1,19 +1,24 @@
 Config SSH jail for SFTP in
 	
-vi /etc/ssh/sshd_config
-Subsystem	sftp	internal-sftp
-Match	Group	sftponly
-				ChrootDirectory	%h								
-				#ForceCommand	/usr/lib/openssh/sftp-server
-				#AllowTcpForwarding	no
-Criar	o	grupo
-groupadd	sftponly
-Criar	usuario
-useradd	juliano.mendes
-passwd	juliano.mendes
-usermod	-aG	sftponly	juliano.mendes
-Bloquear	acesso	via	ssh
-usermod	<usuario>	-s	/bin/false
+`vi /etc/ssh/sshd_config`
+
+`Subsystem sftp internal-sftp`
+`Match	Group	sftponly`
+	`ChrootDirectory	%h								`
+	`#ForceCommand	/usr/lib/openssh/sftp-server`
+	`#AllowTcpForwarding	no`
+
+Create the group who will be jailed
+`groupadd sftponly`
+
+Create users
+`useradd	<user>`
+`passwd <password>`
+`usermod	-aG sftponly <user>`
+
+Block access via ssh
+`usermod	<user> -s /bin/false`
+
 Controle	de	permissão	de	acesso	a	pasta	HOME	do	usuário	deve	
 ser	ROOT
 chown	root:root	<pasta_que_sera_a_root_de_acesso>
