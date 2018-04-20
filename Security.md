@@ -1,4 +1,6 @@
-Config SSH jail for SFTP in
+# Config SSH jail
+
+## Config SSH jail for SFTP in
 	
 `vi /etc/ssh/sshd_config`
 
@@ -9,34 +11,35 @@ Config SSH jail for SFTP in
 		#AllowTcpForwarding	no
 
 
-Create the group who will be jailed
+## Create the group who will be jailed
 
 	groupadd sftponly
 
-Create users
-
+## Users
+### Create
 	useradd	<user>
 	passwd <password>
 	usermod	-aG sftponly <user>
 
-Block access via ssh
+### Block user access via ssh
 
 	usermod	<user> -s /bin/false
 
-Access control folder user HOME do usuário must be ROOT
+## Folder
+### User HOME must be ROOT
 
 	chown	root:root	<root_access_folder>
 
-**	Must be	root/root
+### Must be root/root
 
 	chmod	755	-R	<root_access_folder>
 
-**	Give access to each user to each folder
+## Give access to each user to each folder
 
-	chown	<usuario>:sftponly	<sub_pasta>/
+	chown	<usuario>:sftponly	<sub_folder>/
 
-	chmod	775	<sub_pasta>/
+	chmod	775	<sub_folder>/
 
-Change user home
+## Then, change user HOME
 
 	usermod	-d <path>	<user>
