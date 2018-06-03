@@ -27,6 +27,12 @@ Update and install
 
 `  certbot --apache -d bigbank.com.br`
 
+CentOs
+
+`  yum install epel-release  httpd mod_ssl python-certbot-apache`
+
+`  certbot -i apache -a webroot -w /var/www/html -d bigbank.com.br`
+
 ### Add user ###
   apt-get install sudo
 
