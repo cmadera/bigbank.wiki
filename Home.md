@@ -13,6 +13,7 @@ Update and install sudo
 `  apt-get install -y apache2 libapache2-mod-php5 php5 php5-curl`
 
 ### SSL Cert Installation ###
+#### Debian ####
 Add repository
 
 `vi /etc/apt/sources.list`
@@ -27,7 +28,7 @@ Update and install
 
 `  certbot --apache -d bigbank.com.br`
 
-CentOs
+####CentOs####
 
 `  yum install epel-release  httpd mod_ssl python-certbot-apache`
 
