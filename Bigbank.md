@@ -1,9 +1,7 @@
 ## CentOS 7 ##
-  yum install https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
-
-  yum install http://rpms.remirepo.net/enterprise/remi-release-7.rpm
-
-  yum install yum-utils
+`yum install https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm`
+`yum install http://rpms.remirepo.net/enterprise/remi-release-7.rpm`
+`yum install yum-utils`
 
 One of the programs provided by yum-utils is yum-config-manager, which you can use to enable Remi repository as the default repository for installing different PHP versions as shown.
 
