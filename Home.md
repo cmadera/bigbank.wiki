@@ -56,23 +56,6 @@ Update and install
   http://www.vivaolinux.com.br/dica/PHP-+-Apache-+-MySQL-no-Ubuntu-1204-Instalacao-rapida
   https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-debian-8
 
-## Bigbank ##
-  cd /var/www/html
-
-  git clone https://github.com/cmadera/bigbank.git
-
-  git clone https://github.com/cmadera/monitor.git
-
-  cp monitor/monitor.php .
-
-  mv bigbank/home/ .
-
-  mv bigbank/index.php .
-
-  rm index.html
-
-  rm -rf bigbank/
-
 ## Ionic ## 
 ### Install NodeJs ###
   sudo apt-get update
