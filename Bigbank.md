@@ -3,7 +3,7 @@
 
 `   yum install http://rpms.remirepo.net/enterprise/remi-release-7.rpm`
 
-`   yum install yum-utils`
+`   yum install -y yum-utils`
 
 One of the programs provided by yum-utils is yum-config-manager, which you can use to enable Remi repository as the default repository for installing different PHP versions as shown.
 
@@ -15,7 +15,10 @@ If you want to install PHP 7.1 or PHP 7.2 on CentOS 7, just enable it as shown.
 
 Now install PHP 7 with all necessary modules with the command below.
 
-`  yum install php php-mcrypt php-cli php-gd php-curl php-mysql php-ldap php-zip php-fileinfo `
+`  yum install -y php php-mcrypt php-cli php-gd php-curl php-mysql php-ldap php-zip php-fileinfo `
+
+`  systemctl start httpd.service`
+
 
 ## Bigbank ##
   cd /var/www/html
