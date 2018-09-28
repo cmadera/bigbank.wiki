@@ -19,3 +19,15 @@ mv bigbank/home/ .
 mv bigbank/index.php .
 rm -rf bigbank/
 ```
+
+## MySQL ##
+Source: https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-centos-7
+```
+wget https://dev.mysql.com/get/mysql57-community-release-el7-9.noarch.rpm
+rpm -ivh mysql57-community-release-el7-9.noarch.rpm
+yum -y install mysql-server phpmyadmin
+systemctl start mysqld
+grep 'temporary password' /var/log/mysqld.log
+mysql_secure_installation
+mysqladmin -u root -p version
+```
