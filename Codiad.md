@@ -23,6 +23,9 @@ After finished the installation (create a html project)
   sudo rm -rf /var/www/html/codiad/workspace/html
   sudo ln -s /var/www/html /var/www/html/codiad/workspace/html
   sudo chown www-data:www-data -R /var/www/html
+
+  # CentOS
+  chcon -t httpd_sys_rw_content_t /var/www/html
 ```
 ### Source ###
   https://github.com/Codiad/Codiad/archive/v.2.6.6.zip
