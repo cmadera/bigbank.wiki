@@ -7,6 +7,7 @@
 ### Install CentOS 7 ###
 ```
   yum install -y php-mbstring
+  service httpd restart
   git clone https://github.com/Codiad/Codiad /var/www/html/codiad
   touch /var/www/html/codiad/config.php
   chown apache:apache -R /var/www/html/codiad
