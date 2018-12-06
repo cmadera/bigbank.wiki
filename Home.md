@@ -39,7 +39,9 @@ Update and install
 
   adduser user
 
-  vi /etc/sudoers
+  passwd password
+
+  sudo adduser $1 sudo
 
 
 ### Install MySQL ###
