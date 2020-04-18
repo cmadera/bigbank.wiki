@@ -1,6 +1,8 @@
 ### Rename Debian Hostname
-`vi /etc/hosts`
-`vi /etc/hostname`
+```
+vi /etc/hosts
+vi /etc/hostname
+```
 
 ### Install sudo
 apt-get update
