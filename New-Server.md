@@ -20,7 +20,7 @@ vi /etc/sudoers
 ```
 vi /etc/ssh/sshd_config
 PermitRootLogin no
+/etc/init.d/ssh restart
 ```
 
 
-/etc/init.d/ssh restart
