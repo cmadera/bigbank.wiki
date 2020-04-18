@@ -11,8 +11,10 @@ adduser x
 vi /etc/sudoers
 
 ### No root login
-`vi /etc/ssh/sshd_config`
-`PermitRootLogin no`
+```
+vi /etc/ssh/sshd_config
+PermitRootLogin no
+```
 
 
 /etc/init.d/ssh restart
