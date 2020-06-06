@@ -4,16 +4,11 @@ vi /etc/hosts
 vi /etc/hostname
 ```
 
-### Install sudo
-```
-apt-get update
-apt install sudo
-```
-
 ### Add user
 ```
-adduser x
+adduser user
 vi /etc/sudoers
+user ALL=(ALL) NOPASSWD: ALL
 ```
 
 ### No root login
