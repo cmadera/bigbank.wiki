@@ -15,6 +15,7 @@ user ALL=(ALL) NOPASSWD: ALL
 ```
 vi /etc/ssh/sshd_config
 PermitRootLogin no
+MaxAuthTries 3
 /etc/init.d/ssh restart
 ```
 
